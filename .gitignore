@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv*/
+venv*/
+# benchmark results and checkpoints
+results/
+checkpoints/
+kd_data/
+*.safetensors
+*.bin

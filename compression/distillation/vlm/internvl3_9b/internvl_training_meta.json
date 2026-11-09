@@ -1,0 +1,9 @@
+{
+  "vqav2_teacher_answers": {
+    "root": "/path/to/kd_data/images/",
+    "annotation": "/path/to/kd_data/teacher_answers.jsonl",
+    "data_augment": false,
+    "repeat_time": 1,
+    "length": 10000
+  }
+}
