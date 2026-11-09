@@ -3,9 +3,8 @@
 Scripts that measure latency, power, memory and accuracy of large language models (LLMs),
 vision-language models (VLMs) and speech recognition models on discrete NVIDIA GPUs (e.g. RTX 2070,
 RTX 4090, L40S, A100) and NVIDIA Jetson devices (Orin Nano, Orin NX), uncompressed and compressed with
-quantization, pruning and knowledge distillation. Written for the bachelor thesis _Benchmarking and A
-Comparative Study of LLM Models and Compressed Architectures on the Edge-Cloud Continuum_ (University
-of Innsbruck).
+quantization, pruning and knowledge distillation. Written for the bachelor thesis _Benchmarking of AI Models on the Edge-Cloud Continuum_ 
+(University of Innsbruck).
 
 **Contents:**
 [Quick start](#quick-start) ·
